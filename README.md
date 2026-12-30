@@ -1,17 +1,17 @@
 # Min Pyae Hein | Developer Portfolio
 
-A responsive portfolio showcasing selected software projects, technical skills, work experience, education, and certifications.
+A responsive developer portfolio built with HTML, CSS, and JavaScript. It showcases selected projects, experience, skills, education, and certifications, with theme switching and a live GitHub repository feed.
 
 **Live site:** [View the portfolio](https://minpyaehein.github.io/min-pyae-hein-portfolio/)
 
 ## Features
 
-- Responsive layout for desktop, tablet, and mobile
+- Responsive layouts for desktop, tablet, and mobile
 - Light and dark themes with a saved preference
-- Selected projects with category filters and links to source repositories
-- Work experience, technical skills, education, and certifications
+- Filterable projects with source repository links
+- Experience, technical skills, education, and certifications
 - Recent public repositories fetched from the GitHub API
-- Keyboard accessible navigation and controls
+- Keyboard-accessible navigation and controls
 
 ## Run locally
 
@@ -22,13 +22,13 @@ git clone https://github.com/minpyaehein/min-pyae-hein-portfolio.git
 cd min-pyae-hein-portfolio
 ```
 
-For a local web address, you can also start a server with Python.
+For a local web address, start a server with Python.
 
 ```sh
 python -m http.server 3000
 ```
 
-Then open `http://localhost:3000`.
+Then open http://localhost:3000.
 
 ## Project structure
 
@@ -41,13 +41,11 @@ Then open `http://localhost:3000`.
 
 ## Update the content
 
-Edit `index.html` to update the introduction, projects, experience, skills, and credentials. Theme colors and layout rules are in `styles.css`.
-
-The repository feed uses the public GitHub API. If the API is unavailable, the selected project links remain available.
+Edit `index.html` to update the introduction, projects, experience, skills, and credentials. Theme colors and layout rules are in `styles.css`. Selected project links remain available if the GitHub API is unavailable.
 
 ## Deployment
 
-The site is published with GitHub Pages from the `main` branch. The static files are served directly.
+The static site is published with GitHub Pages from the `main` branch.
 
 ## Profiles
 
