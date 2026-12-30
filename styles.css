@@ -133,6 +133,12 @@ h3 { font-size: 21px; font-weight: 650; }
 .skill-tags + .skill-examples { margin-top: 14px; border-top: 1px solid var(--line); }
 .skill-examples a { color: var(--accent); font-weight: 600; }
 .skill-examples a:hover { text-decoration: underline; }
+.credentials { margin-top: 32px; }
+.credentials-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+.credentials-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
+.credentials-list li { display: flex; flex-direction: column; gap: 3px; padding: 15px 18px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+.credentials-list strong { font-size: 16px; font-weight: 650; line-height: 1.35; }
+.credentials-list span { color: var(--muted); font-size: 14px; }
 
 .about-content { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start; }
 .about-story { color: var(--muted); font-size: 16px; }
@@ -179,7 +185,8 @@ h3 { font-size: 21px; font-weight: 650; }
   .hero-facts { grid-template-columns: 1fr; gap: 8px; }
   .hero-facts > div { padding: 0; }
   .hero-facts > div + div { padding: 0; border: 0; }
-  .featured-grid, .repository-grid, .skills-grid { grid-template-columns: 1fr; }
+  .featured-grid, .repository-grid, .skills-grid, .credentials-list { grid-template-columns: 1fr; }
+  .credentials-heading { align-items: start; flex-direction: column; }
   .section-heading { align-items: start; flex-direction: column; gap: 8px; }
   .experience-card { flex-wrap: wrap; }
   .current-badge { margin-left: 0; }
